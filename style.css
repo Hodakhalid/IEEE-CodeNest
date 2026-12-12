@@ -1,0 +1,263 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.promo {
+  display: none;
+}
+
+.ghost {
+  visibility: hidden;
+}
+
+/* ************* Header ************* */
+.site-header {
+  background-color: #0f172a;
+  padding: 1.2rem 5vw;
+  overflow: hidden;
+}
+
+.brand {
+  float: left;
+}
+
+.brand img {
+  height: 34px;
+  width: auto;
+}
+
+.main-nav {
+  float: right;
+  padding-top: 0.4rem;
+}
+
+.main-nav li {
+  display: inline-block;
+  margin-left: 1.8rem;
+}
+
+.main-nav a {
+  display: inline-block;
+  color: #cbd5e1;
+  font-size: 0.78rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.main-nav a:hover {
+  color: #38bdf8;
+}
+
+/* ************* Hero ************* */
+.hero {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.72)),
+    url("images/hero.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  min-height: 90vh;
+  padding: 9vw 6vw;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero h1 {
+  font-size: 3.6rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.accent {
+  color: #38bdf8;
+}
+
+.lead {
+  max-width: 38rem;
+  margin: 1.4rem auto 2.4rem auto;
+  color: #cbd5e1;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* ************* Buttons ************* */
+.btn {
+  display: inline-block;
+  padding: 0.9em 1.8em;
+  margin: 0.3rem 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: 1px solid #38bdf8;
+  border-radius: 8px;
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.btn-light {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #0f172a;
+}
+
+.btn:hover {
+  opacity: 0.88;
+}
+
+/* ************* Features ************* */
+.features {
+  background-color: #f8fafc;
+  padding: 5rem 4vw;
+  text-align: center;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.features h2,
+.skills h2 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.section-sub {
+  margin-top: 0.7rem;
+  margin-bottom: 3rem;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.card {
+  display: inline-block;
+  vertical-align: top;
+  width: 31%;
+  margin: 0 1% 1.5rem 1%;
+  padding: 1.9rem 1.6rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  border-top: 3px solid #6366f1;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+  text-align: left;
+}
+
+.card-2 {
+  border-top-color: #38bdf8;
+}
+
+.card-3 {
+  border-top-color: #ec4899;
+}
+
+.card .num {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #6366f1;
+}
+
+.card-2 .num {
+  color: #38bdf8;
+}
+
+.card-3 .num {
+  color: #ec4899;
+}
+
+.card h3 {
+  margin-bottom: 0.7rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.card p {
+  color: #475569;
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+/* ************* Skills ************* */
+.skills {
+  background-color: #ffffff;
+  padding: 5rem 4vw 4rem 4vw;
+  text-align: center;
+}
+
+.skills ul {
+  margin-top: 2.2rem;
+}
+
+.skills li {
+  display: inline-block;
+  margin: 0.35rem;
+  padding: 0.55em 1.3em;
+  border-radius: 999px;
+  background-color: #eef2ff;
+  color: #6366f1;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* ************* Ready to start ************* */
+.cta {
+  background-image: linear-gradient(120deg, #6366f1 0%, #38bdf8 100%);
+  padding: 5.5rem 4vw;
+  text-align: center;
+  color: #ffffff;
+}
+
+.cta h2 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.cta p {
+  margin: 0.9rem auto 2.2rem auto;
+  max-width: 30rem;
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.85;
+}
+
+/* ************* Footer ************* */
+.site-footer {
+  background-color: #0f172a;
+  padding: 1.5rem 4vw;
+  text-align: center;
+}
+
+.site-footer p {
+  color: #cbd5e1;
+  font-size: 0.75rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
